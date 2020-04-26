@@ -1,6 +1,6 @@
 # Documentacion General de MEETI
 ----------------------------------
-![GitHub](https://drive.google.com/open?id=1x1TIN1-Whnz4Dfa2CIkZJEAa9qeTfb9f)
+![GitHub](https://drive.google.com/drive/folders/1Q0F4aujVMdHP_rDqu_iCxOGqmGV81Vw4?usp=sharing)
 ### Creacion de Servidor y estructura basica
 <dl>
   <dt>1ª Parte: Creacion de servidor y estructura basica</dt>
