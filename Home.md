@@ -1,5 +1,5 @@
 # Documentacion General de MEETI
 ----------------------------------
-###Pasos en la creacion
-- Servidor express
+### Creacion de Servidor y estructura basica
+    - Servidor express
 
