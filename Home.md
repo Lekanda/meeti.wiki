@@ -1,10 +1,10 @@
 # Documentacion General de MEETI
 ----------------------------------
+  1- [Estructura Basica](Estructura Basica)
 
 ### Creacion de Servidor y estructura basica
 <dl>
-  <dt>1ª Parte: Creacion de servidor y estructura basica</dt>
-  <dd>1- Estructura.</dd>
+  1ª Parte: Creacion de servidor y estructura basica
 
   <dt>2ª Parte: </dt>
   <dd>Does *not* work **very** well. Use HTML <em>tags</em>.</dd>
