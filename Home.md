@@ -1,6 +1,6 @@
 # Documentacion General de MEETI
 ----------------------------------
-  1- [Estructura Basica](Estructura Basica)
+  1- [estructurabasica](estructurabasica)
 
 ### Creacion de Servidor y estructura basica
 <dl>
