@@ -2,6 +2,6 @@
 ----------------------------------
 ### Creacion de Servidor y estructura basica
 
-  1- [Estructura Basica](estructuraBasica)
+  1- [Estructura Basica](estructuraBasica) ( **Git**, **Express**, **dotenv** y folders )
 
 
