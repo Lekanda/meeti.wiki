@@ -2,6 +2,6 @@
 ----------------------------------
 ### Creacion de Servidor y estructura basica
 
-  1- [Estructura Basica](estructurabasica)
+  1- [Estructura Basica](Estructura Basica)
 
 
