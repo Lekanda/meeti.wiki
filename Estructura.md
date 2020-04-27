@@ -2,4 +2,5 @@
 ---
 * ##### [Ver configuraciones iniciales Básicas](Basicos)  _**Express, Estructura Basica, EJS (Template Engine), Google Fonts**_
 * ##### [Crear Configuración para crear un cuenta](crearCuenta)  _**Modelo y vista**_
+* ##### [Crear Configuración para Bases de Datos y sus errores](BD)  _**MySQL/Sequelize, Mensajes de error con FLASH**_
 
