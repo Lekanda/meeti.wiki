@@ -20,26 +20,29 @@
 * en index pral Importar routes `const routes = require('./routes');`  y poner configuracion de rutas `app.use('/', routes()); `
 > _Cap 184_   [Hash De Git](81a4ad8)
 
-### EJS
-* Instalar dependencia EJS ( npm install ejs)
-* habilitar en index pral el Template engine EJS ( app.set('view engine', 'ejs'); )
+### **EJS**
+* Instalar dependencia EJS  `npm install ejs`
+* habilitar en index/pral el Template engine EJS 
+             `app.set('view engine', 'ejs');`
     * Habilitar carpeta de vistas
-            app.set('views', path.join(__dirname, './views'));
+            `app.set('views', path.join(__dirname, './views'));`
     * Cambiar en rutas de 'send' a 'render'
 * Habilitar Archivos estaticos en index/pral
-> _Cap 185_ 
-Cap 186 Bsicos de EJS y Fuentes
-1- instalar dependencia express-ejs-layouts
-2- crear vista layout.ejs
-3- Cargar Normalize mediante link en layout.ejs
-4- Google fonts
-        4.1- Ir a wweb de google fonts elegir dos fuentes Raleway y Staatliches. Copiar el link y poner en layout.ejs
-        4.2- Para que coja las fuentes y el normalize hay que hacer:
-                4.2.1- Poner en layout.ejs en el body <%- body %> para que salga lo que hay en las otras vistas(home, crear-cuenta)
-        4.3- En index/pral en EJS habilitar expressLayouts
+> _Cap 185_
+ 
+### **Basicos de EJS y Fuentes**
+* instalar dependencia express-ejs-layouts
+* crear vista layout.ejs
+* Cargar **Normalize** mediante link en **layout.ejs**
+* Google Fonts configuración
+   * Ir a web de google fonts elegir dos fuentes Raleway y Staatliches en este caso. Copiar el link y poner en layout.ejs
+   * Para que coja las **fuentes** y el **normalize** hay que hacer:
+   * Poner en layout.ejs en el body `<%- body %>` para que salga lo que hay en las otras vistas(home, crear-cuenta)
+   * En index/pral en EJS habilitar expressLayouts
+                `const expressLayouts = require('express-ejs-layouts');`
+                `app.use(expressLayouts);`
+> _Cap 186_
 
-                const expressLayouts = require('express-ejs-layouts');
-                app.use(expressLayouts);
 
 Cap 187 Primeras paginas y nuestro primer middelware
 1- 
