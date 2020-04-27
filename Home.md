@@ -1,7 +1,9 @@
-# Documentacion General de MEETI
+# Proyecto MEETI
 ----------------------------------
-### Creacion de Servidor y estructura basica
+### Servicio WEB para citas Personales
 
-  1- [Estructura Basica](estructuraBasica) ( **Git**, **Express**, **dotenv** y folders )
+1. [¿Que es MEETI?](doc) ( **Git**, **Express**, **dotenv** y folders )
+1. [Estructura Basica](estructuraBasica) ( **Git**, **Express**, **dotenv** y folders )
+
 
 
