@@ -1,11 +1,46 @@
 [Ir a Home](home)
 
-* Crear Git; **init** , **.gitignore** y commit
-* **npm init** para crear el package
-* Instalar dependencia **Express** para crear el servidor web( npm install express)
-* Instalar dependencia **dot.env** para variables( npm install dotenv)
-- * Crear index.js principal
-       * Importar express y dotenv
-       * Crear variable app para express
-       * Puerto de escucha
-* Colocar la variable.env PORT=6000
+
+### **Varios iniciales**
+* Crear carpeta de proyecto, notas.txt, carpeta recursos
+* Iniciar git, crear .gitignore, add y commit
+* npm init
+* Instalar express `npm install express`
+* Instalar dependencia de desarrollo Nodemon
+`npm install --save-dev nodemon`   _o **-g** para global_
+* Crear en variables.env var PORT=7000. Instalar dependencia `npm install dotenv`
+* Crear index pral y crear servidor
+     * Importar express `const express = require('express');`
+     * Crear rutas en index pral
+     * Poner Puerto de escucha a PORT
+> _Cap 182 y 183_   [Hash De Git](81a4ad8)
+
+### **Rutas**
+* crear fol rutas y archivo index.js de rutas
+* pasar rutas de paso anterior-7 con module.exports y **retorna router**
+* en index pral Importar routes `const routes = require('./routes');`  y poner configuracion de rutas `app.use('/', routes()); `
+
+
+Cap 185 EJS
+* Instalar dependencia EJS ( npm install ejs)
+* habilitar en index pral el Template engine EJS ( app.set('view engine', 'ejs'); )
+    * Habilitar carpeta de vistas
+            app.set('views', path.join(__dirname, './views'));
+    * Cambiar en rutas de 'send' a 'render'
+* Habilitar Archivos estaticos en index/pral
+
+Cap 186 Basicos de EJS y Fuentes
+1- instalar dependencia express-ejs-layouts
+2- crear vista layout.ejs
+3- Cargar Normalize mediante link en layout.ejs
+4- Google fonts
+        4.1- Ir a wweb de google fonts elegir dos fuentes Raleway y Staatliches. Copiar el link y poner en layout.ejs
+        4.2- Para que coja las fuentes y el normalize hay que hacer:
+                4.2.1- Poner en layout.ejs en el body <%- body %> para que salga lo que hay en las otras vistas(home, crear-cuenta)
+        4.3- En index/pral en EJS habilitar expressLayouts
+
+                const expressLayouts = require('express-ejs-layouts');
+                app.use(expressLayouts);
+
+Cap 187 Primeras paginas y nuestro primer middelware
+1- 
