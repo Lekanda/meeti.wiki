@@ -48,6 +48,8 @@
 
 
 ### **Primeras paginas y nuestro primer middelware**
-1- 
-
+* Vamos agregar tanto el FOOTER como el HEADER
+  * En **layout.ejs** ponemos el Header  y el Footer
+  * Ponemos la variable de año para "Todos los derechos reservados", para esto, creamos un middleware propio en index/pral donde pondremos:**usuario logeado, flash mss, fecha actual**
+  * Mediante **locals** le pasamos el año en vigor `<%- locals.year %>`, que hemos creado en el Middleware
 > _Cap 187_ 
