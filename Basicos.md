@@ -12,13 +12,13 @@
      * Importar express `const express = require('express');`
      * Crear rutas en index pral
      * Poner Puerto de escucha a PORT
-> _Cap 182 y 183_   [Hash De Git](81a4ad8)
+> _Cap 182 y 183_
 
 ### **Rutas**
 * crear fol rutas y archivo index.js de rutas
 * pasar rutas del index/pral con module.exports y **retorna router**
 * en index pral Importar routes `const routes = require('./routes');`  y poner configuracion de rutas `app.use('/', routes()); `
-> _Cap 184_   [Hash De Git](81a4ad8)
+> _Cap 184_   
 
 ### **EJS**
 * Instalar dependencia EJS  `npm install ejs`
@@ -44,5 +44,7 @@
 > _Cap 186_
 
 
-Cap 187 Primeras paginas y nuestro primer middelware
+### **Primeras paginas y nuestro primer middelware**
 1- 
+
+> _Cap 187_ 
