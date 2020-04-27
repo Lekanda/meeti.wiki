@@ -3,7 +3,7 @@
 ##### Autor: Lekanda.NET
 ---------------------------------
 1. [¿Que es MEETI?](Documentacion)
-1. [¿Como esta realizada la APP?](Estructura)
+1. [¿Como esta Hecha MEETI?](Estructura)
 
 
 
