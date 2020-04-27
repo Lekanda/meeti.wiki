@@ -1,6 +1,5 @@
 [Ir a Home](home)
 
-
 ### **Varios iniciales**
 * Crear carpeta de proyecto, notas.txt, carpeta recursos
 * Iniciar git, crear .gitignore, add y commit
@@ -17,19 +16,19 @@
 
 ### **Rutas**
 * crear fol rutas y archivo index.js de rutas
-* pasar rutas de paso anterior-7 con module.exports y **retorna router**
+* pasar rutas del index/pral con module.exports y **retorna router**
 * en index pral Importar routes `const routes = require('./routes');`  y poner configuracion de rutas `app.use('/', routes()); `
+> _Cap 184_   [Hash De Git](81a4ad8)
 
-
-Cap 185 EJS
+### EJS
 * Instalar dependencia EJS ( npm install ejs)
 * habilitar en index pral el Template engine EJS ( app.set('view engine', 'ejs'); )
     * Habilitar carpeta de vistas
             app.set('views', path.join(__dirname, './views'));
     * Cambiar en rutas de 'send' a 'render'
 * Habilitar Archivos estaticos en index/pral
-
-Cap 186 Basicos de EJS y Fuentes
+> _Cap 185_ 
+Cap 186 Bsicos de EJS y Fuentes
 1- instalar dependencia express-ejs-layouts
 2- crear vista layout.ejs
 3- Cargar Normalize mediante link en layout.ejs
