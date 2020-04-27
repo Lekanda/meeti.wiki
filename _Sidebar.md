@@ -1,6 +1,6 @@
 #### Lekanda.NET GitHub Repos
 ###### [DevJobs](https://github.com/Lekanda/devjobs-heroku)
 ---
-#### INDICE WIKI
+#### INDICE MEETI WIKI
 ###### [Home](Home)
 ---
