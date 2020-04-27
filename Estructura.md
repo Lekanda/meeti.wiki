@@ -1,5 +1,6 @@
-* [Ir a Home](home)
+### [Ir a Home](home)
 ---
 
-* [Ir a Basicos](Basicos)
+##### [Ver configuraciones iniciales Básicas](Basicos)
+##### [Crear Configuración para crear un cuenta](crearCuenta)  _**(Modelo y vista)**_
 
