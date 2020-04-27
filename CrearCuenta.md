@@ -12,5 +12,6 @@
 * En **usuariosController** hacemos que pase el valor **nombrePagina** para _nombre Pestaña_ y _Encabezado pagina_
 
 * En **layout.ejs** ponemos variable `<%- nombrePagina %>` para el **tittle**
+> _Cap 188_
 
 ---
