@@ -1,4 +1,7 @@
-[Ir a Home](home)
+### [Ir a Home](home)
+---
+##### [Ir a Estructura](Estructura)
+---
 
 ### **Varios iniciales**
 * Crear carpeta de proyecto, notas.txt, carpeta recursos
