@@ -1,6 +1,7 @@
-# DOCUMENTACIÓN SOBRE MEETI
---------
+## DOCUMENTACIÓN SOBRE MEETI
+---
 [Ir a Home](home)
+---
 ### **INDICE**
 1. [¿Que es Meeti?](queEs)
 1. [¿Como se usa?](Manejo)
