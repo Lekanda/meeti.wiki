@@ -1,5 +1,4 @@
-## Proyecto MEETI
-### Web de citas personales
+### Pagina Principal
 ##### Autor: Lekanda.NET
 ---------------------------------
 1. [¿Que es MEETI?](Documentacion)
