@@ -14,3 +14,14 @@
 | ----- |:--------:|:-------:|:---------:| ------:|
 | 127.0.0.1 | Meeti | ***** | ***** | 5432 |
 
+* Instalar dependencia `npm install --save bcrypt-nodejs` para encriptar los Passwords
+----
+### Creando el Modelo Usuarios
+* crear Folder **models** y **Usuarios.js**
+
+
+
+
+### Insertando usuarios en la DB
+
+* 
