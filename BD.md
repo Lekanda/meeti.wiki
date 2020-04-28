@@ -45,10 +45,62 @@ En **Index/pral** en la configuracion de la **DB** hay que añadir `require('./m
 > Para quitar los campos que auto- crea la DB poner:  `timestamps: true`
 
 > _Cap 192_
+---
 ### Insertando usuarios en la DB
 
 * Ruta  nueva POST a /crear-cuenta para crear una nueva cuenta 
 * En **usuariosController** crear método **crearNuevaCuenta**
 > BODY-PARSER: Ver [GIST](https://gist.github.com/Lekanda/95e9b72ca86adf96c86eb45f4206d608) sobre instalación. Colocar configuración en index-raiz
 
-> _Cap 192_
+> _Cap 193_
+-----
+### Validar Campos y Connect-Flash y otras dependencias
+* Instalar dependencias `npm install`:
+  * **connect-flash** : Para ver los mensajes
+  * **cookie-parser** : Para leer los datos de las **cookies**
+  * **express-session**: Para no perder el logueado al ir de pagina a pagina
+* En index-raiz importamos el **flash**, **session** y **cookie-parser**
+  * para **session** hay que poner **variable.env** SECRETO y KEY y luego ponerlo en index-raiz sessions-config
+* Connect Flash para agregar los mensajes al proyecto
+  * Poner una variable local(locals) en mi middleware: `res.locals.mensajes = req.flash();`
+* En Controlador **usuariosController** ponemos un try / catch para resolver la creacion de Usuari
+
+> _Cap 194_
+-----
+### Mostrar Alertas I
+* En **usuariosController** ponemos 
+
+ `const erroresSequelize = error.errors.map(err => err.message);`
+* Con esto cojemos todos los **errores** que hay dentro **errors** con nombre **message**
+
+>     <% if(locals.mensajes) { %>
+>           <% const categoria = Object.keys(locals.mensajes) %>
+>           <%= if(categoria.length) { %>
+>            
+>           <% } %> 
+>     <% } %>
+* Esto es la parte de la impresion en **layout.ejs**
+
+> _Cap 195_
+-----
+### Mostrar Alertas II
+* En **layout.ejs**
+
+> <% if(locals.mensajes) { %>
+>>      <% const categoria = Object.keys(locals.mensajes) %>
+>>      <% if(categoria.length) { %>
+>>>        <% locals.mensajes[categoria].forEach(alerta => { %>
+>>>>         <div class="alertas">
+>>>>>          <p class="alerta <%= categoria %>"> <%= alerta %></p>
+>>>>         </div>
+>>>        <% }) %> 
+>>      <% } %> 
+> <% } %>
+
+> Ver [GIST](https://gist.github.com/Lekanda/73c2461e6a3f76ba644d0943c3bc6cfb) sobre la validacion del campo eMail
+
+> _Cap 196_
+-----
+### Configurando Connect Flash
+
+* 
