@@ -101,6 +101,6 @@ En **Index/pral** en la configuracion de la **DB** hay que añadir `require('./m
 
 > _Cap 196_
 -----
-### Configurando Connect Flash
-
+### Configurando Connect Flash y validando con Express Validator
+* [GIST de la Validacion](https://gist.github.com/Lekanda/8905766147ddf4090c2fb460fa16dfa9) con Express-Validator y Sequelize-Validator
 * 
