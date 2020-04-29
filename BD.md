@@ -103,4 +103,16 @@ En **Index/pral** en la configuracion de la **DB** hay que añadir `require('./m
 -----
 ### Configurando Connect Flash y validando con Express Validator
 * [GIST de la Validacion](https://gist.github.com/Lekanda/8905766147ddf4090c2fb460fa16dfa9) con Express-Validator y Sequelize-Validator
-* 
+
+* Para configurar connect flash:
+
+   `app.use(flash());`
+
+    `app.use((req,res,next) => {`
+
+    `res.locals.mensajes = req.flash();`
+
+* `req.flash('exito', 'Hemos enviado un E-mail, confirma tu cuenta');`  para llamarlo
+
+
+> _Cap 197 y 198_
