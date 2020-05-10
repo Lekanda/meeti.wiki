@@ -9,7 +9,10 @@
 > _**Cap 199**_
 ---
 ### Template para el eMail
-*
-
-
+* Crear el Template usando ejs. La configuracion esta dentro de la carpeta config _**emails**_ en **views**
 > _**Cap 200**_
+### Enviar el eMail
+* 
+
+
+> _**Cap 201**_
