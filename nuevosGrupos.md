@@ -12,6 +12,7 @@
 ---
 ### Crear Modelo Categorías y insertarlas
 * En este paso creamos el modelo Categorías.
+* En **Index.js-Raiz** importamos el modelo Categorias en la DB
 
 > En table plus para meter los datos a mano. Para que coja la fecha y hora actual hay que poner **NOW()** en el campo de **creado** y **updated**
 
@@ -19,3 +20,19 @@
   * Hacemos la función asíncrona y buscamos en la DB las Categorías
   * Pasamos a la vista **/nuevo-grupo** los resultados de la búsqueda en la DB
 > _**Cap: 208**_
+---
+### Crear Modelo Grupos y UUID
+* Instalar dependencia **UUID** para crear _IDs_ diferentes:
+           `npm install uuid`
+
+* Crear el modelo **Grupos**. Ver [GIST](https://gist.github.com/Lekanda/3807f75d4ec23a55845889695573bcb8) de **UUID** para ver cambios de la libreria.
+* En **Index.js-Raiz** importamos el modelo Grupos en la DB
+
+> Creamos una pertenencia en el modelo Grupos para 1 a 1 de Usuarios y otra de 1 a 1 de Categorias. Es decir un grupo puede tener un solo propietario y pertenecer a una sola categoria.
+
+> _**Cap: 209**_
+---
+### Almacenando los grupos en la DB
+
+
+> _**Cap: 210**_
