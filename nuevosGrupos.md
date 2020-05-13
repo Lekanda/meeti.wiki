@@ -176,6 +176,14 @@
 ---
 ### Crear el formulario para eliminar grupos 
 > Al eliminar el grupo también se elimina la foto
-* 
+* Ruta nueva get  a **/eliminar-grupo/:grupoId'**, authController.usuarioAutenticado,gruposController.**formEliminarGrupo**
+* Crear el **formEliminarGrupo** 
+ * buscar en DB x **grupoId** y **req.user.id**
 > _**Cap: 221**_ 
 ---
+### Eliminar Grupo y Imagen
+* Ruta nueva POST a /eliminar-grupo/:grupoId', authController.usuarioAutenticado, gruposController.eliminarGrupo
+
+* Crear **eliminarGrupo** . Traer de DB x id de grupo y id de usuario.
+* Borrar imagen con **unlink** y eliminar el grupo
+> _**Cap: 222**_
